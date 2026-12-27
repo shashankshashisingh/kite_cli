@@ -1,0 +1,8 @@
+# Official upstream checkout and build output
+/kite-cli/
+/target/
+
+# Never commit local trading credentials or session files
+.env
+.env.*
+*.token
